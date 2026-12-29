@@ -2,11 +2,11 @@
   "topik_no": 15,
   "judul": "AR Smart Home & Monitoring Energi",
   "pembuat": "Fakhrur Rozi Tsani - 42240182",
-  "status_energi": "HEMAT",
+  "status_energi": "NORMAL",
   "lampu_ruang_on": true,
   "ac_on": true,
+  "tv_on": true,
+  "kipas_on": false,
   "suhu_ruang": 24.5,
-  "daya_watt": 485,
-  "tarif_per_kwh": 1445,
-  "updated_at": "2026-12-26"
+  "daya_watt": 545
 }
