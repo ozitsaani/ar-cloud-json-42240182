@@ -3,10 +3,10 @@
   "judul": "AR Smart Home & Monitoring Energi",
   "pembuat": "Fakhrur Rozi Tsani - 42240182",
   "status_energi": "NORMAL",
-  "lampu_ruang_on": true,
+  "lampu_rgb_on": true,
   "ac_on": true,
-  "tv_on": true,
-  "kipas_on": false,
+  "pc_gaming_on": true,
+  "speaker_on": false,
   "suhu_ruang": 24.5,
-  "daya_watt": 545
+  "daya_watt": 670
 }
